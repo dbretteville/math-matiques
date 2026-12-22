@@ -1,0 +1,35 @@
+1.1 – Forme, intensités, rang : (600, 512) (np.float64(0.0), np.float64(255.0)) 512
+
+2.1 – Fraction d’énergie
+10 0.9297150378368132
+50 0.9881209054134732
+
+3.1 – Erreur mesurée et théorique
+1 0.5185 0.5185
+5 0.3465 0.3465
+10 0.2651 0.2651
+20 0.1919 0.1919
+50 0.1090 0.1090
+100 0.0624 0.0624
+200 0.0267 0.0267
+Erreur V au lieu de Vt : 1.3992622162543031
+Erreur correcte : 0.1918760234174385
+
+4.1 – Coût, puis précision
+Seuil réel : 276.010781671159 premier rang plus coûteux : 277
+Erreur < 10% : k=57, ratio=0.207
+Erreur < 5% : k=125, ratio=0.453
+Erreur < 1% : k=307, ratio=1.112
+
+6.1 – Méthode de la puissance
+1 écart relatif=3.89e-03, durée=0.0227s
+5 écart relatif=1.08e-12, durée=0.0005s
+10 écart relatif=1.49e-16, durée=0.0010s
+50 écart relatif=2.97e-16, durée=0.0041s
+SVD complète : 0.8272 s
+6.2 – Paramètres : 589824 contre 12288 ratio 0.020833333333333332
+
+5.1 – Rang et spectre
+B rang 3 spectre [178.74 166.05 138.97   0.     0.     0.  ]
+B + bruit rang 150 spectre [177.5  165.49 138.66  12.77  12.57  12.44]
+Rapports : [ 1.07  1.19 10.86  1.02  1.01  1.02]

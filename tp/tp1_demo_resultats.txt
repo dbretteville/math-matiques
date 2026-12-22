@@ -1,0 +1,35 @@
+MODE DEMO : données synthétiques, résultats différents de la photographie.
+1.1 – Forme, intensités, rang : (100, 80) (np.float64(0.011322793101350426), np.float64(254.87039198478593)) 80
+
+2.1 – Fraction d’énergie
+10 0.8307617871494611
+50 0.9817351155849758
+
+3.1 – Erreur mesurée et théorique
+1 0.4973 0.4973
+5 0.4565 0.4565
+10 0.4114 0.4114
+20 0.3295 0.3295
+50 0.1351 0.1351
+Erreur V au lieu de Vt : 1.3800750507844521
+Erreur correcte : 0.329518249683164
+
+4.1 – Coût, puis précision
+Seuil réel : 44.19889502762431 premier rang plus coûteux : 45
+Erreur < 10% : k=57, ratio=1.290
+Erreur < 5% : k=68, ratio=1.538
+Erreur < 1% : k=79, ratio=1.787
+
+6.1 – Méthode de la puissance
+1 écart relatif=9.81e-04, durée=0.0001s
+5 écart relatif=3.18e-16, durée=0.0001s
+10 écart relatif=1.59e-16, durée=0.0001s
+50 écart relatif=1.59e-16, durée=0.0003s
+SVD complète : 0.0033 s
+6.2 – Paramètres : 589824 contre 12288 ratio 0.020833333333333332
+Matplotlib absent : les graphiques du TP sont a generer apres installation.
+
+5.1 – Rang et spectre
+B rang 3 spectre [178.74 166.05 138.97   0.     0.     0.  ]
+B + bruit rang 150 spectre [177.5  165.49 138.66  12.77  12.57  12.44]
+Rapports : [ 1.07  1.19 10.86  1.02  1.01  1.02]

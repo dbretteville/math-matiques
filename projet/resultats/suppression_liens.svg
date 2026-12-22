@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="332" viewBox="0 0 800 332">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="34" font-family="Arial" font-size="21" font-weight="bold" fill="#17283c">Les liens les plus influents</text>
+<text x="30" y="56" font-family="Arial" font-size="12" fill="#526578">Écart L1 après suppression d’un seul arc · cinq premiers</text>
+<text x="295" y="98" text-anchor="end" font-family="Arial" font-size="12" fill="#24374a">Module de suivi → Coordonnées de l’Œil</text>
+<rect x="305" y="82" width="420" height="22" rx="3" fill="#e9eef3"/>
+<rect x="305" y="82" width="420.00" height="22" rx="3" fill="#347ca5"/>
+<text x="733" y="98" text-anchor="start" font-family="Arial" font-size="12" fill="#24374a">0.240</text>
+<text x="295" y="142" text-anchor="end" font-family="Arial" font-size="12" fill="#24374a">Coordonnées de l’Œil → Atteindre l’Œil</text>
+<rect x="305" y="126" width="420" height="22" rx="3" fill="#e9eef3"/>
+<rect x="305" y="126" width="271.71" height="22" rx="3" fill="#347ca5"/>
+<text x="733" y="142" text-anchor="start" font-family="Arial" font-size="12" fill="#24374a">0.155</text>
+<text x="295" y="186" text-anchor="end" font-family="Arial" font-size="12" fill="#24374a">Canon orbital → Module de suivi</text>
+<rect x="305" y="170" width="420" height="22" rx="3" fill="#e9eef3"/>
+<rect x="305" y="170" width="234.44" height="22" rx="3" fill="#347ca5"/>
+<text x="733" y="186" text-anchor="start" font-family="Arial" font-size="12" fill="#24374a">0.134</text>
+<text x="295" y="230" text-anchor="end" font-family="Arial" font-size="12" fill="#24374a">Projet Sablière Noire → Canon orbital</text>
+<rect x="305" y="214" width="420" height="22" rx="3" fill="#e9eef3"/>
+<rect x="305" y="214" width="232.75" height="22" rx="3" fill="#347ca5"/>
+<text x="733" y="230" text-anchor="start" font-family="Arial" font-size="12" fill="#24374a">0.133</text>
+<text x="295" y="274" text-anchor="end" font-family="Arial" font-size="12" fill="#24374a">Projet Sablière Noire → Cœur de distorsion</text>
+<rect x="305" y="258" width="420" height="22" rx="3" fill="#e9eef3"/>
+<rect x="305" y="258" width="215.65" height="22" rx="3" fill="#347ca5"/>
+<text x="733" y="274" text-anchor="start" font-family="Arial" font-size="12" fill="#24374a">0.123</text>
+</svg>

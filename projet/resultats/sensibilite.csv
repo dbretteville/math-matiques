@@ -1,0 +1,26 @@
+﻿alpha;theme;iterations;ecart_L1_direct;ecart_L1_numpy;ecart_L1_networkx;top_5
+0;uniforme;1;0.0;0.0;0.0;Canon orbital, Coordonnées de l’Œil, Cœur de distorsion, Règle de l’intrication, Atteindre l’Œil
+0;Boucle temporelle;2;0.0;0.0;0.0;Cœur de distorsion, Forge du Trou Noir, Laboratoire à haute énergie, Projet Sablière Noire, Station du Trou Blanc
+0;Recherche de l’Œil;2;0.0;0.0;0.0;Canon orbital, Coordonnées de l’Œil, Méduse isolante, Observatoire austral, Module de suivi
+0;Navigation;2;0.0;0.0;0.0;Feldspath, Fossile de baudroie, Tombeau des Nomaï, Capsule de secours, Graine de Sombronces
+0;Phénomènes quantiques;2;0.0;0.0;0.0;Règle de l’intrication, Lune quantique, Règle de l’image, Règle du sixième lieu, Rencontre avec Solanum
+0.5;uniforme;28;1.0950268469755997e-13;1.0951656248536779e-13;4.1574035880564963e-13;Atteindre l’Œil, Module de suivi, Projet Sablière Noire, Coordonnées de l’Œil, Lune quantique
+0.5;Boucle temporelle;30;1.755904449618484e-13;1.7556268938623276e-13;5.266915376056502e-13;Projet Sablière Noire, Cœur de distorsion, Tours des Sablières, Laboratoire à haute énergie, Atteindre l’Œil
+0.5;Recherche de l’Œil;30;1.6364687382974807e-13;1.6364687382974807e-13;6.134814878322459e-13;Module de suivi, Coordonnées de l’Œil, Canon orbital, Observatoire austral, Atteindre l’Œil
+0.5;Navigation;28;4.246047957678911e-13;4.246047957678911e-13;0.0;Vaisseau nomaï, Feldspath, Tombeau des Nomaï, Fossile de baudroie, Capsule de secours
+0.5;Phénomènes quantiques;32;1.7313928069029316e-13;1.7313928069029316e-13;6.742384428548576e-13;Lune quantique, Rencontre avec Solanum, Atteindre l’Œil, Règle de l’intrication, Règle de l’image
+0.85;uniforme;57;2.7447488726295433e-13;2.744922344977141e-13;4.615283849540575e-13;Atteindre l’Œil, Coordonnées de l’Œil, Module de suivi, Projet Sablière Noire, Cœur de distorsion
+0.85;Boucle temporelle;64;7.258083023486961e-13;7.256972800462336e-13;2.306231594584318e-12;Projet Sablière Noire, Atteindre l’Œil, Cœur de distorsion, Canon orbital, Tours des Sablières
+0.85;Recherche de l’Œil;69;5.061784325022245e-13;5.061784325022245e-13;1.6148055115294824e-12;Coordonnées de l’Œil, Module de suivi, Atteindre l’Œil, Canon orbital, Observatoire austral
+0.85;Navigation;64;5.408937187034724e-13;5.409145353851841e-13;1.6136467162475299e-12;Atteindre l’Œil, Vaisseau nomaï, Coordonnées de l’Œil, Feldspath, Tombeau des Nomaï
+0.85;Phénomènes quantiques;91;3.40991124225809e-13;3.40991124225809e-13;1.1773637620393629e-12;Rencontre avec Solanum, Lune quantique, Atteindre l’Œil, Règle de l’intrication, Règle de l’image
+0.95;uniforme;73;3.6953079485257945e-13;3.695481420873392e-13;4.2363161589786813e-13;Atteindre l’Œil, Coordonnées de l’Œil, Module de suivi, Projet Sablière Noire, Cœur de distorsion
+0.95;Boucle temporelle;86;8.27685142645862e-13;8.277822871605167e-13;3.002813275809757e-12;Atteindre l’Œil, Projet Sablière Noire, Cœur de distorsion, Canon orbital, Module de suivi
+0.95;Recherche de l’Œil;98;5.448697049104112e-13;5.448558271226034e-13;1.063885091134864e-12;Coordonnées de l’Œil, Atteindre l’Œil, Module de suivi, Canon orbital, Observatoire austral
+0.95;Navigation;87;6.294270660234247e-13;6.294409438112325e-13;1.9936205464254897e-12;Atteindre l’Œil, Vaisseau nomaï, Coordonnées de l’Œil, Feldspath, Tombeau des Nomaï
+0.95;Phénomènes quantiques;145;3.789746294557972e-13;3.7894687388018156e-13;7.953082636902309e-13;Rencontre avec Solanum, Atteindre l’Œil, Lune quantique, Règle de l’intrication, Règle de l’image
+0.99;uniforme;82;3.5840948264809214e-13;3.5842509515937593e-13;1.354175452328299e-12;Atteindre l’Œil, Coordonnées de l’Œil, Module de suivi, Projet Sablière Noire, Cœur de distorsion
+0.99;Boucle temporelle;99;6.51693976561063e-13;6.508474315047863e-13;2.6427679489238187e-12;Atteindre l’Œil, Projet Sablière Noire, Cœur de distorsion, Canon orbital, Module de suivi
+0.99;Recherche de l’Œil;116;4.837935607682198e-13;4.83779682980412e-13;7.688710779163443e-13;Coordonnées de l’Œil, Atteindre l’Œil, Module de suivi, Canon orbital, Observatoire austral
+0.99;Navigation;100;7.484082797937219e-13;7.484221575815297e-13;2.533979970298361e-12;Atteindre l’Œil, Vaisseau nomaï, Coordonnées de l’Œil, Feldspath, Tombeau des Nomaï
+0.99;Phénomènes quantiques;185;4.382119667134532e-13;4.382119667134532e-13;6.218706105620697e-13;Rencontre avec Solanum, Atteindre l’Œil, Lune quantique, Règle de l’intrication, Règle de l’image

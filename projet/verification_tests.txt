@@ -1,0 +1,13 @@
+test_graph (test_analyse.TestPageRank.test_graph) ... ok
+test_networkx (test_analyse.TestPageRank.test_networkx) ... ok
+test_numpy (test_analyse.TestPageRank.test_numpy) ... ok
+test_reference (test_analyse.TestPageRank.test_reference) ... ok
+test_zero (test_analyse.TestPageRank.test_zero) ... ok
+test_goal_rank (test_experiences.TestExploration.test_goal_rank) ... ok
+test_prerequisites (test_experiences.TestExploration.test_prerequisites) ... ok
+test_sensitivity (test_experiences.TestExploration.test_sensitivity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.181s
+
+OK

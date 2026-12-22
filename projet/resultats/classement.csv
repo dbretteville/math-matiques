@@ -1,0 +1,27 @@
+﻿rang;id;decouverte;score;entrees;sorties;essentiel_final
+1;eye;Atteindre l’Œil;0.20629543155685773;4;0;False
+2;coords;Coordonnées de l’Œil;0.10492704138655506;2;1;True
+3;tracking;Module de suivi;0.09444598506722247;3;1;False
+4;project;Projet Sablière Noire;0.0671451188284409;4;2;False
+5;core;Cœur de distorsion;0.05850286899114953;3;1;True
+6;solanum;Rencontre avec Solanum;0.050273004301414424;1;1;False
+7;cannon;Canon orbital;0.04636841940488698;2;1;False
+8;moon;Lune quantique;0.04442294095088231;3;1;False
+9;vessel;Vaisseau nomaï;0.04282746912798359;2;3;True
+10;jelly;Méduse isolante;0.03219099030875532;1;1;False
+11;towers;Tours des Sablières;0.02767048681059054;2;1;False
+12;feldspar;Feldspath;0.023149983312425768;1;1;False
+13;grave;Tombeau des Nomaï;0.023149983312425768;1;1;False
+14;lab;Laboratoire à haute énergie;0.023149983312425768;1;2;False
+15;observatory;Observatoire austral;0.01783174390281163;1;1;False
+16;dark;Règle de l’intrication;0.012513504493197495;0;1;False
+17;forge;Forge du Trou Noir;0.012513504493197495;0;2;False
+18;fossil;Fossile de baudroie;0.012513504493197495;0;1;False
+19;photo;Règle de l’image;0.012513504493197495;0;1;False
+20;pod;Capsule de secours;0.012513504493197495;0;1;False
+21;pole;Règle du sixième lieu;0.012513504493197495;0;1;False
+22;seed;Graine de Sombronces;0.012513504493197495;0;1;False
+23;station;Station du Trou Blanc;0.012513504493197495;0;1;False
+24;statues;Atelier des statues;0.012513504493197495;0;1;False
+25;sun;Station solaire;0.012513504493197495;0;1;False
+26;yard;Chantier de construction;0.012513504493197495;0;2;False

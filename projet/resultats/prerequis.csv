@@ -1,0 +1,27 @@
+﻿decouverte;prerequis_ET;necessaire_dans_le_modele
+station;;False
+lab;;False
+forge;;True
+towers;forge;True
+statues;;False
+sun;;False
+project;towers;True
+core;project;True
+yard;;False
+observatory;;True
+jelly;feldspar;True
+cannon;;False
+tracking;observatory, jelly;True
+coords;tracking;True
+seed;;True
+feldspar;seed;True
+fossil;;True
+pod;;True
+grave;pod;True
+vessel;grave, fossil;True
+photo;;False
+dark;;False
+pole;;False
+moon;photo, dark, pole;False
+solanum;moon;False
+eye;core, coords, vessel;True

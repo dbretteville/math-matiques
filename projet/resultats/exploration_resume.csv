@@ -1,0 +1,4 @@
+﻿strategie;moyenne;mediane;min;max;part_minimum;facultatives_moyenne
+Aléatoire;25.801;26.0;23;26;0.0;10.801
+PageRank classique;23.797;25.0;17;26;0.0;8.797
+PageRank orienté but;15;15.0;15;15;1.0;0

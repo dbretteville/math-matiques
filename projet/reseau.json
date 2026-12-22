@@ -1,0 +1,410 @@
+{
+  "themes": [
+    "Boucle temporelle",
+    "Recherche de l’Œil",
+    "Navigation",
+    "Phénomènes quantiques"
+  ],
+  "nodes": [
+    [
+      "station",
+      "Station du Trou Blanc",
+      0,
+      100,
+      100,
+      "Le transport instantané fournit une piste sur le décalage temporel."
+    ],
+    [
+      "lab",
+      "Laboratoire à haute énergie",
+      0,
+      320,
+      100,
+      "Les essais de téléportation motivent le transfert d’informations dans le passé."
+    ],
+    [
+      "forge",
+      "Forge du Trou Noir",
+      0,
+      100,
+      175,
+      "Les règles d’alignement éclairent le fonctionnement des tours de transport."
+    ],
+    [
+      "towers",
+      "Tours des Sablières",
+      0,
+      320,
+      175,
+      "Le réseau de téléportation permet d’accéder au projet enfoui."
+    ],
+    [
+      "statues",
+      "Atelier des statues",
+      0,
+      100,
+      250,
+      "Les statues associent des observateurs à la conservation des souvenirs."
+    ],
+    [
+      "sun",
+      "Station solaire",
+      0,
+      100,
+      325,
+      "L’expérience solaire renseigne sur les limites du projet originel."
+    ],
+    [
+      "project",
+      "Projet Sablière Noire",
+      0,
+      320,
+      290,
+      "Le dispositif organise les répétitions et abrite un cœur de distorsion avancé."
+    ],
+    [
+      "core",
+      "Cœur de distorsion",
+      0,
+      545,
+      290,
+      "Une source de puissance fonctionnelle pour le voyage final."
+    ],
+    [
+      "yard",
+      "Chantier de construction",
+      1,
+      100,
+      425,
+      "La disparition d’un élément du canon conduit à étudier les courants de l’océan."
+    ],
+    [
+      "observatory",
+      "Observatoire austral",
+      1,
+      320,
+      425,
+      "Le sens de rotation des cyclones donne une solution pour franchir le courant."
+    ],
+    [
+      "jelly",
+      "Méduse isolante",
+      1,
+      320,
+      500,
+      "La protection naturelle des méduses permet de franchir la couche électrique."
+    ],
+    [
+      "cannon",
+      "Canon orbital",
+      1,
+      100,
+      575,
+      "Le lancement répété des sondes vise la recherche de la destination."
+    ],
+    [
+      "tracking",
+      "Module de suivi",
+      1,
+      545,
+      460,
+      "Les résultats de la recherche sont conservés au cœur de la planète océanique."
+    ],
+    [
+      "coords",
+      "Coordonnées de l’Œil",
+      1,
+      765,
+      460,
+      "Les données de destination servent au voyage final."
+    ],
+    [
+      "seed",
+      "Graine de Sombronces",
+      2,
+      100,
+      675,
+      "La graine met en évidence des propriétés inhabituelles des signaux."
+    ],
+    [
+      "feldspar",
+      "Feldspath",
+      2,
+      320,
+      675,
+      "Les observations de l’explorateur éclairent la traversée de la zone électrique."
+    ],
+    [
+      "fossil",
+      "Fossile de baudroie",
+      2,
+      100,
+      750,
+      "Il apporte un indice sur la perception des créatures."
+    ],
+    [
+      "pod",
+      "Capsule de secours",
+      2,
+      100,
+      825,
+      "La balise et les traces des survivants orientent vers leur dernier refuge."
+    ],
+    [
+      "grave",
+      "Tombeau des Nomaï",
+      2,
+      320,
+      825,
+      "Les signaux du refuge permettent de repérer le vaisseau."
+    ],
+    [
+      "vessel",
+      "Vaisseau nomaï",
+      2,
+      545,
+      760,
+      "Son système de propulsion doit être alimenté et recevoir une destination."
+    ],
+    [
+      "photo",
+      "Règle de l’image",
+      3,
+      100,
+      950,
+      "Une image maintient un objet quantique dans un état observable."
+    ],
+    [
+      "dark",
+      "Règle de l’intrication",
+      3,
+      100,
+      1025,
+      "L’absence d’observation permet de changer de position avec un objet quantique."
+    ],
+    [
+      "pole",
+      "Règle du sixième lieu",
+      3,
+      100,
+      1100,
+      "La position du sanctuaire conditionne l’accès à une destination particulière."
+    ],
+    [
+      "moon",
+      "Lune quantique",
+      3,
+      320,
+      1025,
+      "Les trois règles combinées permettent d’atteindre son sixième emplacement."
+    ],
+    [
+      "solanum",
+      "Rencontre avec Solanum",
+      3,
+      545,
+      1025,
+      "La rencontre apporte un éclairage supplémentaire sur la nature de l’Œil."
+    ],
+    [
+      "eye",
+      "Atteindre l’Œil",
+      4,
+      765,
+      760,
+      "Objectif de synthèse du modèle ; distinct de la rencontre optionnelle sur la Lune."
+    ]
+  ],
+  "edges": [
+    [
+      "station",
+      "lab",
+      "Le décalage constaté inspire les essais."
+    ],
+    [
+      "lab",
+      "project",
+      "Les essais expliquent le principe temporel."
+    ],
+    [
+      "lab",
+      "towers",
+      "Les travaux éclairent la conception des tours."
+    ],
+    [
+      "forge",
+      "towers",
+      "Les alignements expliquent leur activation."
+    ],
+    [
+      "forge",
+      "core",
+      "La forge contextualise la technologie de distorsion."
+    ],
+    [
+      "towers",
+      "project",
+      "Les tours donnent une méthode d’accès."
+    ],
+    [
+      "statues",
+      "project",
+      "Les statues éclairent la transmission des souvenirs."
+    ],
+    [
+      "sun",
+      "project",
+      "La station éclaire l’échec du déclenchement prévu."
+    ],
+    [
+      "project",
+      "core",
+      "Le cœur fonctionnel se trouve dans le projet."
+    ],
+    [
+      "project",
+      "cannon",
+      "Le projet permet les essais successifs de sondes."
+    ],
+    [
+      "cannon",
+      "tracking",
+      "Le canon oriente vers les résultats de suivi."
+    ],
+    [
+      "yard",
+      "observatory",
+      "L’élément coulé motive la recherche sur les cyclones."
+    ],
+    [
+      "yard",
+      "cannon",
+      "Le chantier contextualise la fabrication du canon."
+    ],
+    [
+      "observatory",
+      "tracking",
+      "Franchir le courant aide à atteindre le module."
+    ],
+    [
+      "jelly",
+      "tracking",
+      "Franchir l’électricité aide à atteindre le module."
+    ],
+    [
+      "tracking",
+      "coords",
+      "Le module contient les résultats de localisation."
+    ],
+    [
+      "seed",
+      "feldspar",
+      "Le signal mène vers l’explorateur."
+    ],
+    [
+      "feldspar",
+      "jelly",
+      "Ses observations renseignent sur l’isolation."
+    ],
+    [
+      "fossil",
+      "vessel",
+      "Comprendre les créatures aide à naviguer vers le vaisseau."
+    ],
+    [
+      "pod",
+      "grave",
+      "La piste des survivants mène au refuge."
+    ],
+    [
+      "grave",
+      "vessel",
+      "Le signal indique la direction du vaisseau."
+    ],
+    [
+      "vessel",
+      "core",
+      "La panne indique qu’une source de puissance est nécessaire."
+    ],
+    [
+      "vessel",
+      "coords",
+      "Les commandes indiquent le besoin d’une destination."
+    ],
+    [
+      "core",
+      "eye",
+      "Le cœur permet d’alimenter le vaisseau."
+    ],
+    [
+      "coords",
+      "eye",
+      "Les coordonnées définissent la destination."
+    ],
+    [
+      "vessel",
+      "eye",
+      "Le vaisseau est le moyen du voyage final."
+    ],
+    [
+      "photo",
+      "moon",
+      "L’image permet d’approcher la lune."
+    ],
+    [
+      "dark",
+      "moon",
+      "L’intrication permet de changer de position."
+    ],
+    [
+      "pole",
+      "moon",
+      "Le pôle permet d’atteindre le sixième lieu."
+    ],
+    [
+      "moon",
+      "solanum",
+      "Le sixième lieu mène à la rencontre."
+    ],
+    [
+      "solanum",
+      "eye",
+      "La rencontre fournit du contexte (non obligatoire)."
+    ]
+  ],
+  "required": [
+    "core",
+    "coords",
+    "vessel"
+  ],
+  "sources": [
+    [
+      "Consignes du module",
+      "https://cours.gclab.fr/modelisation/evaluation/"
+    ],
+    [
+      "Recherche et voyage final",
+      "https://www.outer-wilds.wiki/exploration/outer-wilds-coordinates"
+    ],
+    [
+      "Planète océanique",
+      "https://www.outer-wilds.wiki/exploration/outer-wilds-giants-deep"
+    ],
+    [
+      "Règles quantiques",
+      "https://www.outer-wilds.wiki/fr/exploration/outer-wilds-quantum-moon"
+    ],
+    [
+      "Accès au projet",
+      "https://www.gamerevolution.com/guides/546291-outer-wilds-ash-twin-project-tower-teleport-into-core/xwp_curated_content"
+    ],
+    [
+      "Exploration par curiosité (GDC)",
+      "https://media.gdcvault.com/GDC%2B2021/beachum_gdc_2021%281%29.pdf"
+    ],
+    [
+      "Repères de navigation",
+      "https://www.playstationtrophies.org/game/outer-wilds-na/print-guide/"
+    ]
+  ]
+}

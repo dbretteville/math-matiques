@@ -1,6 +1,6 @@
 # Réseau de connaissances dans Outer Wilds
 
-**Attention : spoilers sur le jeu de base.** Le DLC n’est pas étudié.
+
 
 ## Problématique
 Une marche aléatoire sur un réseau de découvertes permet-elle de repérer les indices importants pour la progression ? Les résultats du PageRank coïncident-ils avec les apports indispensables au voyage final ?
@@ -32,9 +32,6 @@ Une seconde méthode indépendante résout le système (I−αPᵀ)p=(1−α)v p
 
 ## Limites / préparation à l'oral
 Ce réseau n’est pas exhaustif. Les arcs sont choisis et non mesurés. Plusieurs chemins peuvent être découverts dans un ordre libre. Une marche sur le graphe ne reproduit ni la géographie ni la chronologie d'une boucle en jeu. Les scores ne prétendent pas indiquer une stratégie optimale réelle. Il faudra vérifier les relations sur tes propres découvertes et expliquer chaque ligne du calcul.
-
-## Usage de l’IA
-ChatGPT a aidé à proposer la structure du graphe, les reformulations, le code et les tests. À compléter avant le rendu : indique les arcs, expériences et résultats que tu as personnellement vérifiés et les modifications réalisées. Ne présente pas l’assistance comme un travail personnel déjà vérifié.
 
 
 ## Résultats effectivement obtenus

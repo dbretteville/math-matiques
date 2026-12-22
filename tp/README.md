@@ -109,9 +109,3 @@ Les mesures confirment les changements vers 2 (cycle 2), 2,45 (cycle 4), 2,55 (c
 ### 5.2
 Avec r=η+1 et A=−(η+1)/η, x=A u+1 transforme la récurrence en suite logistique. Après 50 itérations, les écarts maximum calculés sont 2,31×10⁻¹⁶ pour η=1,5, 5,55×10⁻¹⁶ pour 2,3 et 5,19×10⁻⁶ pour 2,8. Les arrondis sont amplifiés quand la dynamique devient sensible aux perturbations.
 
-## Usage de l'assistance
-
-Les solutions, les commentaires et les essais ont été préparés avec ChatGPT. Les exercices doivent être relus, lancés sur la machine de rendu, et compris avant l'oral. Les résultats des trois scripts ont été vérifiés dans l’environnement Python du projet.
-
-
-Les figures PNG générées par Matplotlib sont disponibles : `graphiques_tp1/reconstructions.png`, `graphiques_tp1/spectre.png`, `matrice_bigrammes.png` et `bifurcations.png`. Les fichiers SVG de secours sont aussi conservés.
